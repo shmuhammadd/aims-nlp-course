@@ -7,3 +7,10 @@ __pycache__/
 .ipynb_checkpoints/
 outputs/
 *.pyc
+
+
+# Local only: quiz answer keys, paper PDFs, working decks, aliases
+archive/AIMS2026/
+archive/2027 alias
+AIMS2026/lecture/*.pptx
+~$*
