@@ -4,19 +4,16 @@ AIMS South Africa, 2026. Taught by [Shamsuddeen Hassan Muhammad](https://shmuham
 
 ## About the course
 
-This course teaches how language and multimodal models are trained, adapted, aligned, evaluated and steered. It is taught with African languages and limited compute in view: the practicals use African-language data and are planned for free Google Colab.
-
-The lectures start with n-grams, attention and the Transformer, then move to pretraining data, fine-tuning and alignment. Later lectures cover multilingual data, image and speech models, evaluation, steering, retrieval and agents.
+This course teaches how language and multimodal models are trained, adapted, aligned, evaluated and steered. It is taught with African languages and limited compute in view.
 
 By the end, you can:
 
-- Implement causal attention and next-token training.
+- Build language models and fine-tune them with full fine-tuning, adapters and LoRA (see the [practicals](AIMS2026/practical/README.md)).
 - Explain prompting, LoRA, preference optimisation and safety alignment.
 - Build a multilingual dataset and measure how far annotators agree.
 - Work with image-text, vision-language and speech models.
 - Benchmark a system with the right metric and a paired significance test.
 - Find a direction in a model's activations and steer the model with it.
-- Defend a result with controlled ablations.
 
 You also take on a [project](#project): enter a shared task, or write a paper for AfricaNLP 2027.
 
