@@ -15,5 +15,3 @@ AIMS South Africa, 2026. Taught by [Shamsuddeen Hassan Muhammad](https://shmuham
 | No. | Practical | Colab notebook |
 |---|---|---|
 | 001 | To be added | To be added |
-
-Earlier versions of the course are in the [archive](archive/README.md).

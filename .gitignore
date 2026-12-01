@@ -9,8 +9,7 @@ outputs/
 *.pyc
 
 
-# Local only: quiz answer keys, paper PDFs, working decks, aliases
-archive/AIMS2026/
-archive/2027 alias
+# Local only: archive (not for students) and working decks
+archive/
 AIMS2026/lecture/*.pptx
 ~$*

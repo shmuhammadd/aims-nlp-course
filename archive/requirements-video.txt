@@ -1,3 +1,0 @@
--r requirements-models.txt
-torchvision==0.23.0
-av==16.0.1
