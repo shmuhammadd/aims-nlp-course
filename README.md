@@ -16,11 +16,11 @@ Hands-on Colab notebooks that put the lectures into practice with African-langua
 
 See the [practicals guide](AIMS2026/practical/README.md) for how to start, the matching slides, language codes, data licences, troubleshooting and the practicals coming soon.
 
-| No. | Practical | Description | Colab notebook | Reading material |
-|---|---|---|---|---|
-| 001 | [Full fine-tuning on AfriSenti](AIMS2026/practical/01_full_finetuning_afrisenti.ipynb) | Fine-tune AfroXLMR for tweet sentiment, and compare it with TF-IDF and a frozen encoder | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/shmuhammadd/aims-nlp-course/blob/main/AIMS2026/practical/01_full_finetuning_afrisenti.ipynb) | 1. [AfriSenti: A Twitter Sentiment Analysis Benchmark for African Languages](https://aclanthology.org/2023.emnlp-main.862/)<br>2. [Adapting Pre-trained Language Models to African Languages via Multilingual Adaptive Fine-Tuning](https://aclanthology.org/2022.coling-1.382/)<br>3. [Universal Language Model Fine-tuning for Text Classification](https://arxiv.org/abs/1801.06146) |
-| 002 | [Adapters and LoRA (parameter-efficient fine-tuning)](AIMS2026/practical/02_adapters_and_lora.ipynb) | Write a bottleneck adapter, train LoRA, and compare both with full fine-tuning on quality, size and time | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/shmuhammadd/aims-nlp-course/blob/main/AIMS2026/practical/02_adapters_and_lora.ipynb) | 1. [Parameter-Efficient Transfer Learning for NLP](https://arxiv.org/abs/1902.00751)<br>2. [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685)<br>3. [MAD-X: An Adapter-Based Framework for Multi-Task Cross-Lingual Transfer](https://arxiv.org/abs/2005.00052) |
-| 003 | [Getting and preparing data for continued pretraining (CPT)](AIMS2026/practical/03_cpt_data_pipeline.ipynb) | Download, filter, language-identify, deduplicate, decontaminate, blend and tokenise text in several African languages | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/shmuhammadd/aims-nlp-course/blob/main/AIMS2026/practical/03_cpt_data_pipeline.ipynb) | 1. [FineWeb2: One Pipeline to Scale Them All](https://arxiv.org/abs/2506.20920)<br>2. [Better Quality Pre-training Data and T5 Models for African Languages](https://aclanthology.org/2023.emnlp-main.11/)<br>3. [GlotLID: Language Identification for Low-Resource Languages](https://arxiv.org/abs/2310.16248) |
+| No. | Practical | Reading material |
+|:---:|---|---|
+| 001 | **[Full fine-tuning on AfriSenti](AIMS2026/practical/01_full_finetuning_afrisenti.ipynb)**<br>Fine-tune AfroXLMR for tweet sentiment, and compare it with TF-IDF and a frozen encoder.<br><br>[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/shmuhammadd/aims-nlp-course/blob/main/AIMS2026/practical/01_full_finetuning_afrisenti.ipynb) | 1. [AfriSenti: A Twitter Sentiment Analysis Benchmark for African Languages](https://aclanthology.org/2023.emnlp-main.862/)<br>2. [Adapting Pre-trained Language Models to African Languages via Multilingual Adaptive Fine-Tuning](https://aclanthology.org/2022.coling-1.382/)<br>3. [Universal Language Model Fine-tuning for Text Classification](https://arxiv.org/abs/1801.06146) |
+| 002 | **[Adapters and LoRA (parameter-efficient fine-tuning)](AIMS2026/practical/02_adapters_and_lora.ipynb)**<br>Write a bottleneck adapter, train LoRA, and compare both with full fine-tuning on quality, size and time.<br><br>[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/shmuhammadd/aims-nlp-course/blob/main/AIMS2026/practical/02_adapters_and_lora.ipynb) | 1. [Parameter-Efficient Transfer Learning for NLP](https://arxiv.org/abs/1902.00751)<br>2. [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685)<br>3. [MAD-X: An Adapter-Based Framework for Multi-Task Cross-Lingual Transfer](https://arxiv.org/abs/2005.00052) |
+| 003 | **[Getting and preparing data for continued pretraining (CPT)](AIMS2026/practical/03_cpt_data_pipeline.ipynb)**<br>Download, filter, language-identify, deduplicate, decontaminate, blend and tokenise text in several African languages.<br><br>[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/shmuhammadd/aims-nlp-course/blob/main/AIMS2026/practical/03_cpt_data_pipeline.ipynb) | 1. [FineWeb2: One Pipeline to Scale Them All](https://arxiv.org/abs/2506.20920)<br>2. [Better Quality Pre-training Data and T5 Models for African Languages](https://aclanthology.org/2023.emnlp-main.11/)<br>3. [GlotLID: Language Identification for Low-Resource Languages](https://arxiv.org/abs/2310.16248) |
 
 ## Project
 
@@ -41,13 +41,26 @@ You submit your predictions to the task and write a system-description paper. Se
 
 Suggest any topic that fits the [AfricaNLP 2027 call for papers](https://africanlp.github.io/2027/cfp) and write a paper for submission to the workshop. **A TA must approve your topic before you start.**
 
-- **Formats:** a full paper (4 to 8 pages) or an extended abstract (up to 2 pages, non-archival).
-- **Deadline:** 15 December 2026, 11:59 PM anywhere on Earth, for direct submission on [OpenReview](https://openreview.net/group?id=eacl.org/EACL/2027/Workshop/AfricaNLP). Notification is on 9 January 2027.
+- **Format:** a full paper (4 to 8 pages). Extended abstracts are not accepted for this project.
 - **OpenReview profile:** create it now. A new profile without an institutional email can take up to two weeks to be approved.
 
 ### Writing the paper
 
 - [SemEval system-paper guide](https://semeval.github.io/system-paper-template.html)
-- [Writing a system-description paper](https://github.com/nedjmaou/Writing_a_task_description_paper)
+- Guide to writing a SemEval system-description paper, by Nedjma Ousidhoum: [guide](https://github.com/nedjmaou/Writing_a_task_description_paper) and [slides](https://docs.google.com/presentation/d/1QPy0RNzr5qEX0bmmDh7Op15ChM94KKk1FMjPC29MFjA/edit?usp=sharing)
+- Guide to scientific writing in the age of LLMs, by Nedjma Ousidhoum: [guide](https://github.com/nedjmaou/Writing-Tips)
 - [ACL style files](https://github.com/acl-org/acl-style-files)
-- Example: [AAdaM at SemEval-2024 Task 1](https://aclanthology.org/2024.semeval-1.114/)
+
+### Examples of the best SemEval papers
+
+| Paper | Award | Topic |
+|---|---|---|
+| [GUIR at SemEval-2026 Task 7](https://aclanthology.org/2026.semeval-1.438/) | Best system paper, Task 7 | Cultural knowledge in LLMs |
+| [AILS-NTUA at SemEval-2025 Task 4](https://aclanthology.org/2025.semeval-1.184/) | Best system paper, overall | Unlearning in LLMs |
+| [PALI-NLP at SemEval-2025 Task 1](https://aclanthology.org/2025.semeval-1.161/) | Honourable mention; best system paper, Task 1 | Multimodal idiom recognition |
+| [JNLP at SemEval-2025 Task 11](https://aclanthology.org/2025.semeval-1.4/) | Best system paper, Task 11 | Cross-lingual emotion detection |
+| [AAdaM at SemEval-2024 Task 1](https://aclanthology.org/2024.semeval-1.114/) | Best system paper, overall | Textual relatedness for African and Asian languages |
+| [DAMO-NLP at SemEval-2023 Task 2](https://aclanthology.org/2023.semeval-1.277/) | Best system paper, overall | Multilingual named entity recognition |
+| [NLNDE at SemEval-2023 Task 12](https://aclanthology.org/2023.semeval-1.68/) | Nominated for best system paper | Sentiment analysis for African languages |
+
+All winners: [2026](https://semeval.github.io/SemEval2026/awards.html), [2025](https://semeval.github.io/SemEval2025/awards.html), [2024](https://semeval.github.io/SemEval2024/awards.html), [2023](https://semeval.github.io/SemEval2023/awards.html).
