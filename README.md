@@ -2,6 +2,26 @@
 
 AIMS South Africa, 2026. Taught by [Shamsuddeen Hassan Muhammad](https://shmuhammadd.github.io/) and [Idris Abdulmumin](https://abumafrim.com).
 
+## About the course
+
+This course teaches how language and multimodal models are trained, adapted, aligned, evaluated and steered. It is taught with African languages and limited compute in view: the practicals use African-language data and are planned for free Google Colab.
+
+The lectures start with n-grams, attention and the Transformer, then move to pretraining data, fine-tuning and alignment. Later lectures cover multilingual data, image and speech models, evaluation, steering, retrieval and agents.
+
+By the end, you can:
+
+- Implement causal attention and next-token training.
+- Explain prompting, LoRA, preference optimisation and safety alignment.
+- Build a multilingual dataset and measure how far annotators agree.
+- Work with image-text, vision-language and speech models.
+- Benchmark a system with the right metric and a paired significance test.
+- Find a direction in a model's activations and steer the model with it.
+- Defend a result with controlled ablations.
+
+You also take on a [project](#project): enter a shared task, or write a paper for AfricaNLP 2027.
+
+## Lectures
+
 | No. | Lecture title | Slide | Reading material |
 |---|---|---|---|
 | 001 | Introduction | [Slide](AIMS2026/lecture/00_introduction.pdf) | 1. [Charting the Landscape of African NLP: Mapping Progress and Shaping the Road Ahead](https://aclanthology.org/2025.emnlp-main.1414/)<br>2. [Towards Afrocentric NLP for African Languages: Where We Are and Where We Can Go](https://aclanthology.org/2022.acl-long.265/)<br>3. [The Rise of AfricaNLP: A Survey of Contributions, Contributors, Community Impact, and Bibliometric Analysis](https://arxiv.org/abs/2509.25477) |
@@ -64,3 +84,19 @@ Suggest any topic that fits the [AfricaNLP 2027 call for papers](https://african
 | [NLNDE at SemEval-2023 Task 12](https://aclanthology.org/2023.semeval-1.68/) | Nominated for best system paper | Sentiment analysis for African languages |
 
 All winners: [2026](https://semeval.github.io/SemEval2026/awards.html), [2025](https://semeval.github.io/SemEval2025/awards.html), [2024](https://semeval.github.io/SemEval2024/awards.html), [2023](https://semeval.github.io/SemEval2023/awards.html).
+
+### Examples of the best AfricaNLP papers
+
+Each paper won a best paper award at the workshop.
+
+| Paper | Year | Topic |
+|---|:---:|---|
+| [Evaluating Robustness of LLMs to Typographical Noise in Yorùbá QA](https://aclanthology.org/2025.africanlp-1.29/) | 2025 | Question answering |
+| [ANGOFA: Leveraging OFA Embedding Initialization and Synthetic Data for Angolan Language Model](https://arxiv.org/abs/2404.02534) | 2024 | Pretrained models |
+| [AfriSenti: A Twitter Sentiment Analysis Benchmark for African Languages](https://aclanthology.org/2023.emnlp-main.862/) | 2023 | Sentiment analysis |
+| [MasakhaNEWS: News Topic Classification for African languages](https://arxiv.org/abs/2304.09972) | 2023 | Text classification |
+| [AfriSign: Machine Translation for African Sign Languages](https://openreview.net/forum?id=EHldk3J2xk) | 2023 | Sign language translation |
+| [MasakhaNER: Named Entity Recognition for African Languages](https://aclanthology.org/2021.tacl-1.66/) | 2021 | Named entity recognition |
+| [Congolese Swahili Machine Translation for Humanitarian Response](https://arxiv.org/abs/2103.10734) | 2021 | Machine translation |
+
+More papers: [AfricaNLP 2026 proceedings](https://aclanthology.org/events/africanlp-2026/) and [AfricaNLP 2025 proceedings](https://aclanthology.org/events/africanlp-2025/).
