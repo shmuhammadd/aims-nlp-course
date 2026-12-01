@@ -1,6 +1,6 @@
 # Advanced Language and Multimodal Models
 
-AIMS South Africa, 2026. Taught by [Shamsuddeen Hassan Muhammad](https://shmuhammadd.github.io/) and [Idris Abdulmumin](https://abumafrim.github.io/).
+AIMS South Africa, 2026. Taught by [Shamsuddeen Hassan Muhammad](https://shmuhammadd.github.io/) and [Idris Abdulmumin](https://abumafrim.com).
 
 | No. | Lecture title | Slide | Reading material |
 |---|---|---|---|
