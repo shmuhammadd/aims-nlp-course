@@ -12,8 +12,12 @@ AIMS South Africa, 2026. Taught by [Shamsuddeen Hassan Muhammad](https://shmuham
 
 ## Practicals
 
-| No. | Practical | Colab notebook |
-|---|---|---|
-| 001 | [Full fine-tuning on AfriSenti](AIMS2026/practical/01_full_finetuning_afrisenti.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/shmuhammadd/aims-nlp-course/blob/main/AIMS2026/practical/01_full_finetuning_afrisenti.ipynb) |
-| 002 | [Adapters and LoRA (parameter-efficient fine-tuning)](AIMS2026/practical/02_adapters_and_lora.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/shmuhammadd/aims-nlp-course/blob/main/AIMS2026/practical/02_adapters_and_lora.ipynb) |
-| 003 | [Getting and preparing data for continued pretraining (CPT)](AIMS2026/practical/03_cpt_data_pipeline.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/shmuhammadd/aims-nlp-course/blob/main/AIMS2026/practical/03_cpt_data_pipeline.ipynb) |
+Hands-on Colab notebooks that put the lectures into practice with African-language data. Each one downloads its own data from the Hugging Face Hub, explains every step, lists the choices and alternatives, and ends with exercises. They are planned for free Colab: a T4 GPU for 001 and 002, and CPU only for 003.
+
+See the [practicals guide](AIMS2026/practical/README.md) for how to start, the matching slides, language codes, data licences, troubleshooting and the practicals coming soon.
+
+| No. | Practical | Description | Colab notebook |
+|---|---|---|---|
+| 001 | [Full fine-tuning on AfriSenti](AIMS2026/practical/01_full_finetuning_afrisenti.ipynb) | Fine-tune AfroXLMR for tweet sentiment, and compare it with TF-IDF and a frozen encoder | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/shmuhammadd/aims-nlp-course/blob/main/AIMS2026/practical/01_full_finetuning_afrisenti.ipynb) |
+| 002 | [Adapters and LoRA (parameter-efficient fine-tuning)](AIMS2026/practical/02_adapters_and_lora.ipynb) | Write a bottleneck adapter, train LoRA, and compare both with full fine-tuning on quality, size and time | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/shmuhammadd/aims-nlp-course/blob/main/AIMS2026/practical/02_adapters_and_lora.ipynb) |
+| 003 | [Getting and preparing data for continued pretraining (CPT)](AIMS2026/practical/03_cpt_data_pipeline.ipynb) | Download, filter, language-identify, deduplicate, decontaminate, blend and tokenise text in several African languages | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/shmuhammadd/aims-nlp-course/blob/main/AIMS2026/practical/03_cpt_data_pipeline.ipynb) |
