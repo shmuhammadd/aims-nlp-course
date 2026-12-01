@@ -47,8 +47,8 @@ Suggest any topic that fits the [AfricaNLP 2027 call for papers](https://african
 ### Writing the paper
 
 - [SemEval system-paper guide](https://semeval.github.io/system-paper-template.html)
-- Guide to writing a SemEval system-description paper, by Nedjma Ousidhoum: [guide](https://github.com/nedjmaou/Writing_a_task_description_paper) and [slides](https://docs.google.com/presentation/d/1QPy0RNzr5qEX0bmmDh7Op15ChM94KKk1FMjPC29MFjA/edit?usp=sharing)
-- Guide to scientific writing in the age of LLMs, by Nedjma Ousidhoum: [guide](https://github.com/nedjmaou/Writing-Tips)
+- Guide to writing a SemEval system-description paper: [guide](https://github.com/nedjmaou/Writing_a_task_description_paper) and [slides](https://docs.google.com/presentation/d/1QPy0RNzr5qEX0bmmDh7Op15ChM94KKk1FMjPC29MFjA/edit?usp=sharing)
+- Guide to scientific writing in the age of LLMs: [guide](https://github.com/nedjmaou/Writing-Tips)
 - [ACL style files](https://github.com/acl-org/acl-style-files)
 
 ### Examples of the best SemEval papers
