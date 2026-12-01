@@ -4,7 +4,7 @@ AIMS South Africa, 2026. Taught by [Shamsuddeen Hassan Muhammad](https://shmuham
 
 | No. | Lecture title | Slide | Reading material |
 |---|---|---|---|
-| 001 | Introduction | [Slide](AIMS2026/lecture/00_introduction.pdf) | 1. [Charting the Landscape of African NLP: Mapping Progress and Shaping the Road Ahead](https://aclanthology.org/2025.emnlp-main.1414/)<br>2. [Towards Afrocentric NLP for African Languages: Where We Are and Where We Can Go](https://aclanthology.org/2022.acl-long.265/) |
+| 001 | Introduction | [Slide](AIMS2026/lecture/00_introduction.pdf) | 1. [Charting the Landscape of African NLP: Mapping Progress and Shaping the Road Ahead](https://aclanthology.org/2025.emnlp-main.1414/)<br>2. [Towards Afrocentric NLP for African Languages: Where We Are and Where We Can Go](https://aclanthology.org/2022.acl-long.265/)<br>3. [The Rise of AfricaNLP: A Survey of Contributions, Contributors, Community Impact, and Bibliometric Analysis](https://arxiv.org/abs/2509.25477) |
 | 002 | From Counting Words to Pretrained Transformers (1) | [Slide](AIMS2026/lecture/02_Language_Modelling.pdf) | 1. [Neural Machine Translation by Jointly Learning to Align and Translate](https://arxiv.org/abs/1409.0473)<br>2. [Attention Is All You Need](https://arxiv.org/abs/1706.03762) |
 | 003 | From Counting Words to Pretrained Transformers (2) | [Slide](AIMS2026/lecture/03_language_Modelling.pdf) | 1. [The State of Large Language Models for African Languages: Progress and Challenges](https://arxiv.org/abs/2506.02280) |
 | 004 | From Counting Words to Pretrained Transformers (3) | [Slide](AIMS2026/lecture/04_Language_Modelling.pdf) | 1. [A Comprehensive Overview of Large Language Models](https://arxiv.org/abs/2307.06435) |
