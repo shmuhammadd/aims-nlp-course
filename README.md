@@ -13,7 +13,7 @@ By the end, you can:
 - Build a multilingual dataset and measure how far annotators agree.
 - Work with image-text, vision-language and speech models.
 - Benchmark a system with the right metric and a paired significance test.
-- Find a direction in a model's activations and steer the model with it.
+- Align large language models in post-training.
 
 You also take on a [project](#project): enter a shared task, or write a paper for AfricaNLP 2027.
 
