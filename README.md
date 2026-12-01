@@ -54,12 +54,6 @@ Choose **one** of two options: take part in a shared task, or write a paper on y
 
 You submit your predictions to the task and write a system-description paper. Select an African language from those the task offers. Read the rules and dates on the task page before you start.
 
-### Option 2: Suggest a topic for AfricaNLP 2027
-
-Suggest any topic that fits the [AfricaNLP 2027 call for papers](https://africanlp.github.io/2027/cfp) and write a paper for submission to the workshop. **A TA must approve your topic before you start.**
-
-- **Format:** a full paper (4 to 8 pages). Extended abstracts are not accepted for this project.
-- **OpenReview profile:** create it now. A new profile without an institutional email can take up to two weeks to be approved.
 
 ### Writing the paper
 
@@ -83,18 +77,3 @@ Suggest any topic that fits the [AfricaNLP 2027 call for papers](https://african
 
 All winners: [2026](https://semeval.github.io/SemEval2026/awards.html), [2025](https://semeval.github.io/SemEval2025/awards.html), [2024](https://semeval.github.io/SemEval2024/awards.html), [2023](https://semeval.github.io/SemEval2023/awards.html).
 
-### Examples of the best AfricaNLP papers
-
-Each paper won a best paper award at the workshop.
-
-| Paper | Year | Topic |
-|---|:---:|---|
-| [Evaluating Robustness of LLMs to Typographical Noise in Yorùbá QA](https://aclanthology.org/2025.africanlp-1.29/) | 2025 | Question answering |
-| [ANGOFA: Leveraging OFA Embedding Initialization and Synthetic Data for Angolan Language Model](https://arxiv.org/abs/2404.02534) | 2024 | Pretrained models |
-| [AfriSenti: A Twitter Sentiment Analysis Benchmark for African Languages](https://aclanthology.org/2023.emnlp-main.862/) | 2023 | Sentiment analysis |
-| [MasakhaNEWS: News Topic Classification for African languages](https://arxiv.org/abs/2304.09972) | 2023 | Text classification |
-| [AfriSign: Machine Translation for African Sign Languages](https://openreview.net/forum?id=EHldk3J2xk) | 2023 | Sign language translation |
-| [MasakhaNER: Named Entity Recognition for African Languages](https://aclanthology.org/2021.tacl-1.66/) | 2021 | Named entity recognition |
-| [Congolese Swahili Machine Translation for Humanitarian Response](https://arxiv.org/abs/2103.10734) | 2021 | Machine translation |
-
-More papers: [AfricaNLP 2026 proceedings](https://aclanthology.org/events/africanlp-2026/) and [AfricaNLP 2025 proceedings](https://aclanthology.org/events/africanlp-2025/).
