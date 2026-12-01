@@ -28,14 +28,14 @@ Choose **one** of two options: take part in a shared task, or write a paper on y
 
 ### Option 1: Take part in a shared task
 
-| Shared task | What you build | African languages | Key dates |
-|---|---|---|---|
-| [MMCultureQA](https://mmcultureqa-semeval27.github.io) (SemEval-2027 Task 6) | A system that answers a written or spoken question about an image | Swahili and Amharic; Oromo and Somali announced | Evaluation: 10–31 January 2027<br>Paper: February 2027 (tentative) |
-| [CLaS: Cross-Lingual Alignment and Steering of LLMs](https://clas-semeval2027.github.io/clas.semeval2027/task/) (SemEval-2027 Task 7) | A method that makes an LLM answer in a target language by changing its internal activations | Swahili | Evaluation: 10–31 January 2027<br>Paper: February 2027 (tentative) |
-| [ArtEmotion-28](https://github.com/artemotion-28/artemotion-28) (SemEval-2027 Task 12) | A model that predicts the emotion or sentiment a painting evokes in speakers of different languages | Hausa, Igbo, Yoruba, Swahili, Kinyarwanda, Emakhuwa, isiZulu, isiXhosa, Setswana, isiNdebele, Darija | Evaluation: 10–31 January 2027; subtask 3 closes 16 January<br>Paper: February 2027 (tentative) |
-| [AfriGuard](https://africanlp.github.io/2027/shared-task) (AfricaNLP 2027) | A small generative LLM (at most 5B parameters) that classifies prompts as safe or unsafe and by safety category | Amharic, Hausa, Igbo, Oromo, Shona, Swahili, Twi, Wolof, Yoruba, isiZulu | Development: 18 November – 23 December 2026<br>Test: 24 December 2026 – 5 January 2027<br>Paper: 10 January 2027 |
+| Shared task | What you build |
+|---|---|
+| [MMCultureQA](https://mmcultureqa-semeval27.github.io) (SemEval-2027 Task 6) | A system that answers a written or spoken question about an image |
+| [CLaS: Cross-Lingual Alignment and Steering of LLMs](https://clas-semeval2027.github.io/clas.semeval2027/task/) (SemEval-2027 Task 7) | A method that makes an LLM answer in a target language by changing its internal activations |
+| [ArtEmotion-28](https://github.com/artemotion-28/artemotion-28) (SemEval-2027 Task 12) | A model that predicts the emotion or sentiment a painting evokes in speakers of different languages |
+| [AfriGuard](https://africanlp.github.io/2027/shared-task) (AfricaNLP 2027) | A small generative LLM (at most 5B parameters) that classifies prompts as safe or unsafe and by safety category |
 
-You submit your predictions to the task and write a system-description paper. Read the rules on the task page before you start.
+You submit your predictions to the task and write a system-description paper. Select an African language from those the task offers. Read the rules and dates on the task page before you start.
 
 ### Option 2: Suggest a topic for AfricaNLP 2027
 
