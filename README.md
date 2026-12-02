@@ -47,19 +47,31 @@ See the [practicals guide](AIMS2026/practical/README.md) for how to start, the m
 
 ## Project
 
-Choose **one** of two options: take part in a shared task, or write a paper on your own topic for AfricaNLP 2027.
+### Required: one multimodal shared task
 
-### Option 1: Take part in a shared task
+Every student takes part in one of these two tasks and writes a system-description paper.
 
 | Shared task | What you build |
 |---|---|
 | [MMCultureQA](https://mmcultureqa-semeval27.github.io) (SemEval-2027 Task 6) | A system that answers a written or spoken question about an image |
-| [CLaS: Cross-Lingual Alignment and Steering of LLMs](https://clas-semeval2027.github.io/clas.semeval2027/task/) (SemEval-2027 Task 7) | A method that makes an LLM answer in a target language by changing its internal activations |
 | [ArtEmotion-28](https://github.com/artemotion-28/artemotion-28) (SemEval-2027 Task 12) | A model that predicts the emotion or sentiment a painting evokes in speakers of different languages |
-| [AfriGuard](https://africanlp.github.io/2027/shared-task) (AfricaNLP 2027) | A small generative LLM (at most 5B parameters) that classifies prompts as safe or unsafe and by safety category |
 
-You submit your predictions to the task and write a system-description paper. Select an African language from those the task offers. Read the rules and dates on the task page before you start.
+Submit your predictions to the task. Select an African language from those the task offers. Read the rules and dates on the task page before you start.
 
+### Optional: another shared task or an AfricaNLP paper
+
+You may also do one of the following, in addition to the required task.
+
+| Option | What you do |
+|---|---|
+| [CLaS: Cross-Lingual Alignment and Steering of LLMs](https://clas-semeval2027.github.io/clas.semeval2027/task/) (SemEval-2027 Task 7) | Build a method that makes an LLM answer in a target language by changing its internal activations |
+| [AfriGuard](https://africanlp.github.io/2027/shared-task) (AfricaNLP 2027) | Build a small generative LLM (at most 5B parameters) that classifies prompts as safe or unsafe and by safety category |
+| Your own topic for AfricaNLP 2027 | Write a paper on any topic that fits the [call for papers](https://africanlp.github.io/2027/cfp). **A TA must approve your topic before you start.** |
+
+For your own topic:
+
+- **Format:** a full paper (4 to 8 pages). Extended abstracts are not accepted for this project.
+- **OpenReview profile:** create it now. A new profile without an institutional email can take up to two weeks to be approved.
 
 ### Writing the paper
 
