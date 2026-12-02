@@ -64,6 +64,8 @@ Submit your predictions to the task. Select an African language from those the t
 
 You may also do one of the following, in addition to the required task.
 
+If you take on an optional part, we give you additional office hours for it. Use them to discuss your idea, plan your experiments and get help when you are stuck. Request one whenever you need it.
+
 | Option | What you do |
 |---|---|
 | [CLaS: Cross-Lingual Alignment and Steering of LLMs](https://clas-semeval2027.github.io/clas.semeval2027/task/) (SemEval-2027 Task 7) | Build a method that makes an LLM answer in a target language by changing its internal activations |
