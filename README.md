@@ -72,10 +72,7 @@ If you take on an optional part, we give you additional office hours for it. Use
 | [AfriGuard](https://africanlp.github.io/2027/shared-task) (AfricaNLP 2027) | Build a small generative LLM (at most 5B parameters) that classifies prompts as safe or unsafe and by safety category |
 | Your own topic for AfricaNLP 2027 | Write a paper on any topic that fits the [call for papers](https://africanlp.github.io/2027/cfp). |
 
-For your own topic:
-
-- **Format:** a full paper (4 to 8 pages). Extended abstracts are not accepted for this project.
-- **OpenReview profile:** create it now. A new profile without an institutional email can take up to two weeks to be approved.
+> **Warning:** to submit a paper to AfricaNLP, you need an [OpenReview](https://openreview.net) account. Create it early: a new profile without an institutional email can take up to two weeks to be approved.
 
 ### Writing the paper
 
