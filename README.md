@@ -47,6 +47,8 @@ See the [practicals guide](AIMS2026/practical/README.md) for how to start, the m
 
 ## Project
 
+We support you in both the required and the optional parts. Request an office hour to discuss your work.
+
 ### Required: one multimodal shared task
 
 Every student takes part in one of these two tasks and writes a system-description paper.
@@ -66,7 +68,7 @@ You may also do one of the following, in addition to the required task.
 |---|---|
 | [CLaS: Cross-Lingual Alignment and Steering of LLMs](https://clas-semeval2027.github.io/clas.semeval2027/task/) (SemEval-2027 Task 7) | Build a method that makes an LLM answer in a target language by changing its internal activations |
 | [AfriGuard](https://africanlp.github.io/2027/shared-task) (AfricaNLP 2027) | Build a small generative LLM (at most 5B parameters) that classifies prompts as safe or unsafe and by safety category |
-| Your own topic for AfricaNLP 2027 | Write a paper on any topic that fits the [call for papers](https://africanlp.github.io/2027/cfp). **A TA must approve your topic before you start.** |
+| Your own topic for AfricaNLP 2027 | Write a paper on any topic that fits the [call for papers](https://africanlp.github.io/2027/cfp). |
 
 For your own topic:
 
