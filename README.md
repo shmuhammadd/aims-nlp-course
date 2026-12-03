@@ -26,6 +26,7 @@ You also take on a [project](#project): enter a shared task, or write a paper fo
 | 003 | From Counting Words to Pretrained Transformers (2) | [Slide](AIMS2026/lecture/03_language_Modelling.pdf) | 1. [The State of Large Language Models for African Languages: Progress and Challenges](https://arxiv.org/abs/2506.02280) |
 | 004 | From Counting Words to Pretrained Transformers (3) | [Slide](AIMS2026/lecture/04_Language_Modelling.pdf) | 1. [A Comprehensive Overview of Large Language Models](https://arxiv.org/abs/2307.06435) |
 | 005 | Fuel for Language Models (1): Data, compute and the laws of scale | [Slide](AIMS2026/lecture/005_Pretraining_Corpora.pdf) | 1. [Quality at a Glance: An Audit of Web-Crawled Multilingual Datasets](https://arxiv.org/abs/2103.12028)<br>2. [Language Model Tokenizers Introduce Unfairness Between Languages](https://arxiv.org/abs/2305.15425) |
+| 006 | Fuel for Language Models (2): Data, compute and the laws of scale | [Slide](AIMS2026/lecture/006_Pretraining_Corpora_2.pdf) | 1. [Whose Language Counts as High Quality? Measuring Language Ideologies in Text Data Selection](https://arxiv.org/abs/2201.10474)<br>2. [The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale](https://arxiv.org/abs/2406.17557)<br>3. [Scaling Laws for Neural Language Models](https://arxiv.org/abs/2001.08361) |
 
 ## Practicals
 
